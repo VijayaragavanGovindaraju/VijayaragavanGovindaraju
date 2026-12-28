@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1200" height="480" viewBox="0 0 1200 480" fill="none"
+     font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" role="img" aria-labelledby="title desc">
+  <title id="title">Selected engineering projects</title>
+  <desc id="desc">MQ Agent Self-Healer, 253K+ records. Sentinel AI Governance, zero-trust. Enterprise Bid Win/Loss ML, 70.8% to 77%. Partner Multi-Agent Pipeline, 1,966 profiles.</desc>
+  <defs>
+    <filter id="shadow" x="-15%" y="-25%" width="130%" height="155%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#475569" flood-opacity=".09"/>
+    </filter>
+    <rect id="card" width="578" height="218" rx="22" fill="#FFFFFF"
+          stroke="#E2E8F0" stroke-width="1" filter="url(#shadow)"/>
+    <rect id="badge" x="-26" y="-26" width="52" height="52" rx="15" fill="currentColor" opacity=".08"/>
+  </defs>
+  <style>
+    .title { fill: #0F172A; font-size: 28px; font-weight: 750; letter-spacing: -.8px }
+    .stack { fill: #475569; font-size: 19px }
+    .metric { fill: #0F172A; font-size: 17px; font-weight: 650 }
+    @keyframes breathe { 0%,100% { opacity: .08 } 50% { opacity: .35 } }
+    @media (prefers-reduced-motion: no-preference) {
+      .halo { animation: breathe 3.6s ease-in-out infinite }
+    }
+  </style>
+
+  <g transform="translate(12.5 11.5)" color="#FF4A03">
+    <use xlink:href="#card"/>
+    <g transform="translate(56 51)">
+      <use xlink:href="#badge"/>
+      <g stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M-13-2A13 13 0 0 1 10-8L13-5M13-13V-5H5M13 2A13 13 0 0 1-10 8L-13 5M-13 13V5H-5"/>
+        <path d="M-7 0H-4L-1-5 2 5 5 0H8"/>
+      </g>
+    </g>
+    <g transform="translate(364 51)">
+      <rect y="-18" width="184" height="36" rx="18" fill="currentColor" fill-opacity=".055" stroke="currentColor" stroke-opacity=".22"/>
+      <circle class="halo" cx="20" r="9" fill="currentColor" opacity=".14"/>
+      <circle cx="20" r="4.2" fill="currentColor"/>
+      <text class="metric" x="101" y="6" text-anchor="middle">253K+ Records</text>
+    </g>
+    <text class="title" x="30" y="119">MQ Agent Self-Healer</text>
+    <text class="stack" x="30" y="157">Go · LangGraph · MCP · IBM MQ ·
+      <tspan x="30" dy="28">Prometheus · Grafana · Loki · Playwright</tspan>
+    </text>
+  </g>
+
+  <g transform="translate(609.5 11.5)" color="#059669">
+    <use xlink:href="#card"/>
+    <g transform="translate(56 51)">
+      <use xlink:href="#badge"/>
+      <g stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M0-15 12-10V-2Q12 9 0 15Q-12 9-12-2V-10ZM-5-1 -1 3 6-5"/>
+      </g>
+    </g>
+    <g transform="translate(403 51)">
+      <rect y="-18" width="145" height="36" rx="18" fill="currentColor" fill-opacity=".055" stroke="currentColor" stroke-opacity=".22"/>
+      <circle class="halo" cx="20" r="9" fill="currentColor" opacity=".14" style="animation-delay: -0.8s"/>
+      <circle cx="20" r="4.2" fill="currentColor"/>
+      <text class="metric" x="81.5" y="6" text-anchor="middle">Zero-Trust</text>
+    </g>
+    <text class="title" x="30" y="119">Sentinel AI Governance</text>
+    <text class="stack" x="30" y="157">Go Security Gate · LangGraph · Local Ollama ·
+      <tspan x="30" dy="28">PHI Mask · 3D R3F</tspan>
+    </text>
+  </g>
+
+  <g transform="translate(12.5 249.5)" color="#0284C7">
+    <use xlink:href="#card"/>
+    <g transform="translate(56 51)">
+      <use xlink:href="#badge"/>
+      <g stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M-13 13V5M-5 13V1M3 13V5M11 13V-3M-13-3 -5-9 2-5 13-14M5-14H13V-6"/>
+      </g>
+    </g>
+    <g transform="translate(379 51)">
+      <rect y="-18" width="169" height="36" rx="18" fill="currentColor" fill-opacity=".055" stroke="currentColor" stroke-opacity=".22"/>
+      <circle class="halo" cx="20" r="9" fill="currentColor" opacity=".14" style="animation-delay: -1.6s"/>
+      <circle cx="20" r="4.2" fill="currentColor"/>
+      <text class="metric" x="93.5" y="6" text-anchor="middle">70.8% → 77%</text>
+    </g>
+    <text class="title" x="30" y="119">Enterprise Bid Win/Loss ML</text>
+    <text class="stack" x="30" y="157">3,491 Projects · SageMaker · Databricks MLflow ·
+      <tspan x="30" dy="28">LightGBM · XGBoost</tspan>
+    </text>
+  </g>
+
+  <g transform="translate(609.5 249.5)" color="#FF4A03">
+    <use xlink:href="#card"/>
+    <g transform="translate(56 51)">
+      <use xlink:href="#badge"/>
+      <g stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M-10-10 10 10M-10 10 10-10"/>
+        <g fill="#FFFFFF">
+          <circle r="5"/><circle cx="-11" cy="-11" r="3.6"/><circle cx="11" cy="11" r="3.6"/>
+          <circle cx="11" cy="-11" r="3.6"/><circle cx="-11" cy="11" r="3.6"/>
+        </g>
+      </g>
+    </g>
+    <g transform="translate(374 51)">
+      <rect y="-18" width="174" height="36" rx="18" fill="currentColor" fill-opacity=".055" stroke="currentColor" stroke-opacity=".22"/>
+      <circle class="halo" cx="20" r="9" fill="currentColor" opacity=".14" style="animation-delay: -2.4s"/>
+      <circle cx="20" r="4.2" fill="currentColor"/>
+      <text class="metric" x="96" y="6" text-anchor="middle">1,966 Profiles</text>
+    </g>
+    <text class="title" x="30" y="119">Partner Multi-Agent Pipeline</text>
+    <text class="stack" x="30" y="157">5-Agent LangGraph · Groq/Gemini/NIM Failover ·
+      <tspan x="30" dy="28">37 Automated Tests</tspan>
+    </text>
+  </g>
+</svg>

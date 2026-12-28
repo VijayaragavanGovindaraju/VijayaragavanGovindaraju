@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1200" height="160" viewBox="0 0 1200 160" fill="none"
+     font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" role="img" aria-labelledby="title desc">
+  <title id="title">Engineering focus</title>
+  <desc id="desc">Multi-agent AI, data and ML platforms, distributed systems, and zero-trust governance.</desc>
+  <defs>
+    <filter id="shadow" x="-15%" y="-25%" width="130%" height="155%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#475569" flood-opacity=".09"/>
+    </filter>
+    <rect id="pill" x="-134" y="-47" width="268" height="94" rx="47"
+          fill="#FFFFFF" stroke="#E2E8F0" filter="url(#shadow)"/>
+    <g id="arrow" stroke-linecap="round" stroke-width="2">
+      <path class="flow" d="M-13 0H12" stroke="currentColor" stroke-dasharray="4 5"/>
+      <path d="M7-5 13 0 7 5" stroke="currentColor" stroke-linejoin="round"/>
+    </g>
+  </defs>
+  <style>
+    @keyframes flow { to { stroke-dashoffset: -18 } }
+    @keyframes drift { 0%,100% { transform: translateY(2px) } 50% { transform: translateY(-2px) } }
+    @media (prefers-reduced-motion: no-preference) {
+      .flow { animation: flow 1.3s linear infinite }
+      .stage { animation: drift 6s ease-in-out infinite }
+    }
+  </style>
+  <g transform="translate(0 87)" text-anchor="middle">
+    <use xlink:href="#arrow" x="295" color="#FF4A03"/>
+    <use xlink:href="#arrow" x="600" color="#0284C7"/>
+    <use xlink:href="#arrow" x="905" color="#059669"/>
+    <g transform="translate(142 0)" color="#FF4A03">
+      <g class="stage">
+        <use xlink:href="#pill"/>
+        <g transform="translate(0 -43)">
+          <circle r="22" fill="#FFFFFF" stroke="#E2E8F0"/>
+          <circle r="21" fill="currentColor" opacity=".05"/>
+          <g stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2">
+            <path d="M-9 6 0-9 9 6Z"/><g fill="#FFFFFF"><circle cy="-9" r="3.5"/><circle cx="-9" cy="6" r="3.5"/><circle cx="9" cy="6" r="3.5"/></g>
+          </g>
+        </g>
+        <text y="5" fill="#0F172A" font-size="19" font-weight="700" letter-spacing="-.55">Multi-Agent AI</text>
+        <text y="29" fill="#475569" font-size="15">LangGraph · MCP · Failover</text>
+      </g>
+    </g>
+    <g transform="translate(447 0)" color="#0284C7">
+      <g class="stage" style="animation-delay: -1.3s">
+        <use xlink:href="#pill"/>
+        <g transform="translate(0 -43)">
+          <circle r="22" fill="#FFFFFF" stroke="#E2E8F0"/>
+          <circle r="21" fill="currentColor" opacity=".05"/>
+          <g stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2">
+            <path d="M-13-6 0-12 13-6 0 0ZM-13 0 0 6 13 0M-13 6 0 12 13 6"/>
+          </g>
+        </g>
+        <text y="5" fill="#0F172A" font-size="19" font-weight="700" letter-spacing="-.55">Data &amp; ML Platforms</text>
+        <text y="29" fill="#475569" font-size="15" textLength="222" lengthAdjust="spacingAndGlyphs">Databricks · SageMaker · MLflow</text>
+      </g>
+    </g>
+    <g transform="translate(753 0)" color="#FF4A03">
+      <g class="stage" style="animation-delay: -2.6s">
+        <use xlink:href="#pill"/>
+        <g transform="translate(0 -43)">
+          <circle r="22" fill="#FFFFFF" stroke="#E2E8F0"/>
+          <circle r="21" fill="currentColor" opacity=".05"/>
+          <g stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2">
+            <rect x="-6" y="-12" width="12" height="7" rx="2"/><path d="M0-5V0M-9 5V0H9V5"/><rect x="-13" y="5" width="8" height="7" rx="1.5"/><rect x="5" y="5" width="8" height="7" rx="1.5"/>
+          </g>
+        </g>
+        <text y="5" fill="#0F172A" font-size="19" font-weight="700" letter-spacing="-.55">Distributed Systems</text>
+        <text y="29" fill="#475569" font-size="15" textLength="231" lengthAdjust="spacingAndGlyphs">Go Workers · IBM MQ · Self-Healing</text>
+      </g>
+    </g>
+    <g transform="translate(1058 0)" color="#059669">
+      <g class="stage" style="animation-delay: -3.9s">
+        <use xlink:href="#pill"/>
+        <g transform="translate(0 -43)">
+          <circle r="22" fill="#FFFFFF" stroke="#E2E8F0"/>
+          <circle r="21" fill="currentColor" opacity=".05"/>
+          <g stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2">
+            <path d="M0-13 11-9V-2Q11 8 0 13Q-11 8-11-2V-9ZM-5 0 -1 4 5-4"/>
+          </g>
+        </g>
+        <text y="5" fill="#0F172A" font-size="19" font-weight="700" letter-spacing="-.55">Zero-Trust Governance</text>
+        <text y="29" fill="#475569" font-size="15" textLength="226" lengthAdjust="spacingAndGlyphs">Policy Gates · PHI Mask · SHA-256</text>
+      </g>
+    </g>
+  </g>
+</svg>

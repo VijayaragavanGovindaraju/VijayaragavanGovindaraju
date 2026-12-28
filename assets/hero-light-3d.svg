@@ -1,0 +1,182 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1200" height="320" viewBox="0 0 1200 320" fill="none"
+     font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" role="img" aria-labelledby="title desc">
+  <title id="title">Vijayaragavan G | Forward Deployed Engineer</title>
+  <desc id="desc">Available for high-impact engineering. Multi-Agent AI · Databricks · Python &amp; Go Systems. Six agent nodes exchange signals through a central hub.</desc>
+  <defs>
+    <pattern id="lattice" width="48" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#CBD5E1"/>
+      <circle cx="25" cy="15" r="1" fill="#CBD5E1"/>
+    </pattern>
+    <radialGradient id="fade">
+      <stop offset=".5" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="edge">
+      <ellipse cx="945" cy="161" rx="262" ry="165" fill="url(#fade)"/>
+    </mask>
+    <linearGradient id="glass" x2=".85" y2=".8">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset=".58" stop-color="#FFFFFF" stop-opacity=".96"/>
+      <stop offset="1" stop-color="#E2E8F0" stop-opacity=".78"/>
+    </linearGradient>
+    <linearGradient id="sides">
+      <stop offset="0" stop-color="#E2E8F0"/>
+      <stop offset=".46" stop-color="#FFFFFF"/>
+      <stop offset=".56" stop-color="#E2E8F0"/>
+      <stop offset="1" stop-color="#CBD5E1"/>
+    </linearGradient>
+    <filter id="blur" x="-50%" y="-80%" width="200%" height="280%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+    <!-- A common tile keeps all six satellites on the same projection. -->
+    <path id="face" d="M-74-4 -8-40Q0-44 8-40L74-4Q82 0 74 4L8 40Q0 44-8 40L-74 4Q-82 0-74-4Z"/>
+    <g id="slab" stroke="#CBD5E1" stroke-linejoin="round">
+      <path d="M-78 0V14Q-78 16-74 18L-8 54Q0 58 8 54L74 18Q78 16 78 14V0L0 39Z" fill="url(#sides)"/>
+      <use xlink:href="#face" fill="url(#glass)"/>
+      <path d="M-74 4 0 45 74 4" stroke="#FFFFFF" opacity=".7"/>
+    </g>
+    <g id="satellite">
+      <use xlink:href="#face" y="27" fill="#475569" opacity=".19" filter="url(#blur)"/>
+      <use xlink:href="#slab" y="12"/>
+      <use xlink:href="#face" y="9" fill="currentColor" stroke="currentColor" stroke-width="3"/>
+      <use xlink:href="#slab" y="-6"/>
+      <path d="M34 28 56 16" stroke="currentColor" stroke-width="4"/>
+    </g>
+    <g id="port">
+      <use xlink:href="#satellite" transform="scale(.32)"/>
+      <ellipse cy="-2" rx="7" ry="4" fill="currentColor"/>
+    </g>
+    <g id="spark" stroke="#CBD5E1" stroke-width="1.5">
+      <path d="M-4 0H4M0-4V4"/>
+    </g>
+    <!-- The motion paths are also the visible wires. -->
+    <path id="nw" d="M819 84 945 157"/>
+    <path id="ne" d="M1071 84 945 157"/>
+    <path id="sw" d="M945 157 819 230"/>
+    <path id="se" d="M945 157 1071 230"/>
+    <path id="west" d="M739 157 783 131Q791 126 800 131L850 160Q859 165 868 160L895 144"/>
+    <path id="east" d="M995 170 1022 154Q1031 149 1040 154L1090 183Q1099 188 1107 183L1151 157"/>
+    <g id="packet" fill="currentColor">
+      <circle r="9" opacity=".14"/>
+      <circle r="4.5" stroke="#FFFFFF" stroke-width="1.5"/>
+    </g>
+  </defs>
+  <style>
+    @keyframes float { 0%,100% { transform: translateY(2px) } 50% { transform: translateY(-5px) } }
+    @keyframes ping { from { transform: scale(.75); opacity: .45 } to { transform: scale(2.4); opacity: 0 } }
+    @media (prefers-reduced-motion: no-preference) {
+      .lift { animation: float 5.6s ease-in-out infinite }
+      .offset { animation-delay: -2.8s }
+      .ping { animation: ping 2.6s ease-out infinite }
+    }
+    @media (prefers-reduced-motion: reduce) { .traffic { display: none } }
+  </style>
+
+  <g transform="translate(14 0)">
+    <g transform="translate(11 59)" fill="#059669">
+      <circle r="11" opacity=".11"/>
+      <circle class="ping" r="6" fill="none" stroke="#059669" opacity=".3"/>
+      <circle r="5.5"/>
+    </g>
+    <text x="33" y="64" fill="#475569" font-weight="700" font-size="15" letter-spacing="2.1">AVAILABLE FOR HIGH-IMPACT ENGINEERING</text>
+    <text x="-3" y="148" fill="#0F172A" font-size="69" font-weight="850" letter-spacing="-2.9" textLength="635" lengthAdjust="spacingAndGlyphs">VIJAYARAGAVAN G</text>
+    <text y="204" fill="#FF4A03" font-size="36" font-weight="700" letter-spacing="-.9">Forward Deployed Engineer</text>
+    <text y="249" fill="#475569" font-size="24" font-weight="500" letter-spacing="-.3">Multi-Agent AI · Databricks · Python &amp; Go Systems</text>
+  </g>
+
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <rect x="680" width="520" height="320" fill="url(#lattice)" mask="url(#edge)"/>
+    <path d="M718 158 945 27 1172 158 945 289ZM788 158 945 67 1102 158 945 249Z" stroke="#E2E8F0" stroke-dasharray="4 6"/>
+    <use xlink:href="#spark" x="750" y="81"/>
+    <use xlink:href="#spark" x="1141" y="234"/>
+    <use xlink:href="#spark" x="945" y="27"/>
+    <use xlink:href="#spark" x="945" y="289"/>
+    <g stroke="#CBD5E1" stroke-width="2">
+      <use xlink:href="#nw"/>
+      <use xlink:href="#ne"/>
+      <use xlink:href="#sw"/>
+      <use xlink:href="#se"/>
+      <use xlink:href="#west"/>
+      <use xlink:href="#east"/>
+    </g>
+    <g class="traffic">
+      <use xlink:href="#packet" color="#FF4A03">
+        <animateMotion dur="3.4s" begin="-1.3s" repeatCount="indefinite"><mpath xlink:href="#nw"/></animateMotion>
+      </use>
+      <use xlink:href="#packet" color="#0284C7">
+        <animateMotion dur="3.8s" begin="-1.1s" repeatCount="indefinite"><mpath xlink:href="#ne"/></animateMotion>
+      </use>
+      <use xlink:href="#packet" color="#FF4A03">
+        <animateMotion dur="3.7s" begin="-2.6s" repeatCount="indefinite"><mpath xlink:href="#sw"/></animateMotion>
+      </use>
+      <use xlink:href="#packet" color="#0284C7">
+        <animateMotion dur="3.2s" begin="-2.1s" repeatCount="indefinite"><mpath xlink:href="#se"/></animateMotion>
+      </use>
+      <use xlink:href="#packet" color="#FF4A03">
+        <animateMotion dur="4.5s" begin="-2.2s" repeatCount="indefinite"><mpath xlink:href="#west"/></animateMotion>
+      </use>
+      <use xlink:href="#packet" color="#0284C7">
+        <animateMotion dur="4.2s" begin="-1.7s" repeatCount="indefinite"><mpath xlink:href="#east"/></animateMotion>
+      </use>
+    </g>
+    <use xlink:href="#port" x="739" y="157" color="#FF4A03"/>
+    <use xlink:href="#port" x="1151" y="157" color="#0284C7"/>
+
+    <!-- The four functional agents and their projected line icons. -->
+    <g stroke-width="2.8">
+      <g transform="translate(819 76)" color="#FF4A03">
+        <g class="lift">
+          <use xlink:href="#satellite" transform="scale(.57)"/>
+          <g transform="matrix(1 .55 -1 .55 0 -3)" stroke="currentColor" stroke-width="2.2">
+            <path d="M-5-7H7V5M-7-5V7H5"/>
+            <circle cx="-7" cy="-7" r="3"/><circle cx="7" cy="7" r="3"/>
+          </g>
+        </g>
+      </g>
+      <g transform="translate(1071 76)" color="#0284C7">
+        <g class="lift offset">
+          <use xlink:href="#satellite" transform="scale(.57)"/>
+          <path d="M-17-7 0-16 17-7 0 2ZM-17-1 0 8 17-1" stroke="currentColor"/>
+        </g>
+      </g>
+      <g transform="translate(819 225)" color="#0284C7">
+        <g class="lift offset">
+          <use xlink:href="#satellite" transform="scale(.57)"/>
+          <path d="M-9-8 -18-3 -9 2M9-8 18-3 9 2M4-11 -4 5" stroke="currentColor"/>
+        </g>
+      </g>
+      <g transform="translate(1071 225)" color="#059669">
+        <g class="lift">
+          <use xlink:href="#satellite" transform="scale(.57)"/>
+          <path d="M0-15 16-8Q15 2 0 9Q-15 2-16-8ZM-6-4 -1 0 7-7" stroke="currentColor"/>
+        </g>
+      </g>
+    </g>
+
+    <!-- Stacked glass hub with a raised three-way routing mark. -->
+    <g transform="translate(945 112)">
+      <use xlink:href="#face" y="84" fill="#475569" opacity=".18" filter="url(#blur)"/>
+      <use xlink:href="#slab" y="59"/>
+      <use xlink:href="#face" y="52" fill="#0284C7" opacity=".86"/>
+      <use xlink:href="#slab" y="36"/>
+      <use xlink:href="#face" y="29" fill="#FF4A03"/>
+      <use xlink:href="#slab" y="13"/>
+      <g class="lift">
+        <use xlink:href="#face" y="3" fill="#FF4A03" opacity=".16" filter="url(#blur)"/>
+        <use xlink:href="#slab" y="-10"/>
+        <use xlink:href="#face" transform="translate(0 -10) scale(.81)" stroke="#E2E8F0" stroke-width="1.7"/>
+        <g transform="translate(0 -11)">
+          <path d="M-29-7 0 2 29-7M0 2V17" stroke="#FF4A03" stroke-width="5"/>
+          <g fill="#FF4A03" stroke="#FFFFFF" stroke-width="2">
+            <ellipse cx="-29" cy="-7" rx="10" ry="6.5"/>
+            <ellipse cx="29" cy="-7" rx="10" ry="6.5"/>
+            <ellipse cy="17" rx="10" ry="6.5"/>
+            <ellipse cy="2" rx="12" ry="8"/>
+          </g>
+        </g>
+        <path d="M33 25 56 12" stroke="#FF4A03" stroke-width="3"/>
+      </g>
+    </g>
+  </g>
+</svg>
