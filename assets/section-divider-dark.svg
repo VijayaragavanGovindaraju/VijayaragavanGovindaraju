@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+  width="1200" height="12" viewBox="0 0 1200 12" fill="none"
+  font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif"
+  role="img" aria-labelledby="title">
+  <title id="title">Section divider</title>
+  <style>
+    @keyframes scan { from { transform: translateX(-200px) } to { transform: translateX(1200px) } }
+    .scan { animation: scan 7s ease-in-out infinite -2s }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important }
+      .traffic { display: none }
+    }
+  </style>
+  <defs>
+    <linearGradient id="flash">
+      <stop offset="0" stop-color="#FF6B35" stop-opacity="0"/><stop offset=".76" stop-color="#FF6B35"/><stop offset="1" stop-color="#FF6B35" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path d="M0 6.5H1200" stroke="#1E293B"/>
+  <g class="scan" transform="translate(446 0)">
+    <rect y="5.5" width="200" height="2" rx="1" fill="url(#flash)"/>
+    <circle cx="154" cy="6.5" r="5" fill="#FF6B35" opacity=".16"/><circle cx="154" cy="6.5" r="2.5" fill="#FF6B35"/>
+  </g>
+</svg>

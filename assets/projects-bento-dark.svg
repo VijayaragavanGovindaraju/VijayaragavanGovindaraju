@@ -1,0 +1,201 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+  width="1200" height="480" viewBox="0 0 1200 480" fill="none"
+  font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif"
+  role="img" aria-labelledby="title">
+  <title id="title">Four projects in automated recovery, AI governance, prediction and agent orchestration</title>
+  <style>
+    @keyframes drift { 0%,100% { transform: translateY(1px) } 50% { transform: translateY(-7px) } }
+    .float { animation: drift 5.8s ease-in-out infinite }
+    @keyframes glow { 0%,100% { opacity:.09 } 50% { opacity:.32 } }
+    .pulse { animation: glow 3.4s ease-in-out infinite }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important }
+      .traffic { display: none }
+    }
+  </style>
+  <defs>
+    <filter id="shadow" x="-60%" y="-80%" width="220%" height="280%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#030712" flood-opacity="0.41"/>
+      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#030712" flood-opacity="0.48"/>
+    </filter>
+    <linearGradient id="top" x2="1" y2="1"><stop offset="0" stop-color="#526780"/><stop offset="1" stop-color="#23364C"/></linearGradient>
+    <linearGradient id="left" x2=".9" y2=".25"><stop offset="0" stop-color="#334962"/><stop offset="1" stop-color="#23364C"/></linearGradient>
+    <linearGradient id="right" x2=".2" y2="1"><stop offset="0" stop-color="#23364C"/><stop offset="1" stop-color="#0D1117"/></linearGradient>
+    <linearGradient id="shine" x2="1" y2="1"><stop offset="0" stop-color="#0D1117"/><stop offset="1" stop-color="#526780"/></linearGradient>
+    <filter id="glow" x="-180%" y="-180%" width="460%" height="460%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+    <path id="plane" d="M-75-3-7-40Q0-44 7-40L75-3Q81 0 75 3L7 40Q0 44-7 40L-75 3Q-81 0-75-3Z"/>
+    <g id="base" stroke="#526780" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-78 0V12Q-78 15-74 17L-7 54Q0 57 7 54L74 17Q78 15 78 12V0L0 40Z" fill="url(#left)"/>
+      <path d="M0 41V55L74 17Q78 15 78 12V0Z" fill="url(#right)"/>
+      <use xlink:href="#plane" fill="url(#top)" fill-opacity=".92"/>
+      <path d="M-72 5-4 42Q0 44 4 42L72 5" stroke="#94A3B8" opacity=".8"/>
+    </g>
+    <g id="cube" stroke="#526780" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-60 0 0 32V86L-56 56Q-60 54-60 50Z" fill="url(#left)" fill-opacity=".91"/>
+      <path d="M60 0 0 32V86L56 56Q60 54 60 50Z" fill="url(#right)" fill-opacity=".92"/>
+      <path d="M-60 41 0 73 60 41" stroke="currentColor" stroke-width="4" filter="url(#glow)" opacity=".68"/>
+      <path d="M-60 41 0 73 60 41" stroke="currentColor" stroke-width="2.5"/>
+      <path d="M-60 12 0 44 60 12M0 33V84" stroke="#94A3B8" opacity=".7"/>
+      <path d="M21 46 45 33M21 53 34 46" stroke="currentColor" stroke-width="3"/>
+      <path d="M-48 28V34M-41 32V38M-34 36V42" stroke="#94A3B8" stroke-width="2.5"/>
+      <use xlink:href="#plane" transform="scale(.77)" fill="url(#top)"/>
+      <use xlink:href="#plane" transform="scale(.65)" stroke="currentColor" fill="currentColor" fill-opacity=".055" stroke-opacity=".4"/>
+    </g>
+  </defs>
+  <defs>
+    <filter id="panel" x="-10%" y="-12%" width="120%" height="130%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#030712" flood-opacity="0.38"/>
+    </filter>
+    <rect id="card" width="578" height="218" rx="21" fill="#0D1117" fill-opacity=".92" stroke="#1E293B" filter="url(#panel)"/>
+  </defs>
+  <g transform="translate(12.5 11.5)" color="#FF6B35">
+    <use xlink:href="#card" />
+    <g transform="translate(28 47)">
+      <rect y="-18" width="184" height="36" rx="18" fill="currentColor" fill-opacity=".075" stroke="currentColor" stroke-opacity=".32"/>
+      <circle class="pulse" cx="20" r="9" fill="currentColor" style="animation-delay: -0s" opacity=".12"/>
+      <circle cx="20" r="4" fill="currentColor"/>
+      <text x="101" y="6" font-size="17" fill="#F8FAFC" font-weight="650" text-anchor="middle">253K+ Records</text>
+    </g>
+    <g stroke-linecap="round" stroke-linejoin="round">
+      <path d="M343 42H385L442 75 488 48 549 83M363 83H403L453 54" stroke="#1E293B"/>
+      <path d="M347 40H375M367 80H388" stroke="#526780" stroke-dasharray="2 5"/>
+      <path d="M373 53H406L451 79 480 62" stroke="#526780" stroke-width="1.5"/>
+  <g class="traffic" fill="#FF6B35">
+    <circle r="7" opacity=".48" filter="url(#glow)"/><circle r="3.7" stroke="#0D1117" stroke-width="1"/>
+    <animateMotion path="M373 53H406L451 79 480 62" dur="3.8s" begin="-1s" repeatCount="indefinite" calcMode="paced"/>
+  </g>
+      <path d="M480 69 521 45H550" stroke="#526780" stroke-width="1.5"/>
+  <g class="traffic" fill="#38BDF8">
+    <circle r="7" opacity=".48" filter="url(#glow)"/><circle r="3.7" stroke="#0D1117" stroke-width="1"/>
+    <animateMotion path="M480 69 521 45H550" dur="3.2s" begin="-2s" repeatCount="indefinite" calcMode="paced"/>
+  </g>
+      <circle cx="373" cy="53" r="3" fill="#526780"/><circle cx="550" cy="45" r="3" fill="#526780"/>
+      <g transform="translate(480 40) scale(0.59)" color="#FF6B35">
+    <g filter="url(#shadow)"><use xlink:href="#base" y="71"/></g>
+    <use xlink:href="#plane" y="60" fill="currentColor" opacity=".24" filter="url(#glow)"/>
+    <use xlink:href="#plane" y="58" stroke="currentColor" fill="currentColor" fill-opacity=".1" stroke-width="1.5"/>
+    <g class="float" style="animation-delay: -0s">
+      <use xlink:href="#cube" />
+      <g transform="matrix(1.22 .65 -1.22 .65 0 0)"><g stroke="#FF6B35" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"><path d="M-13 0H-7L-3-9 3 10 7 0H13"/></g></g>
+    </g>
+  </g>
+    </g>
+    <text x="28" y="119" font-size="28" fill="#F8FAFC" font-weight="750" letter-spacing="-.85">MQ Agent Self-Healer</text>
+    <text x="28" y="157" fill="#94A3B8" font-size="19">Go · LangGraph · MCP · IBM MQ ·
+      <tspan x="28" dy="28">Prometheus · Grafana · Loki · Playwright</tspan>
+    </text>
+  </g>
+  <g transform="translate(609.5 11.5)" color="#10B981">
+    <use xlink:href="#card" />
+    <g transform="translate(28 47)">
+      <rect y="-18" width="145" height="36" rx="18" fill="currentColor" fill-opacity=".075" stroke="currentColor" stroke-opacity=".32"/>
+      <circle class="pulse" cx="20" r="9" fill="currentColor" style="animation-delay: -1s" opacity=".12"/>
+      <circle cx="20" r="4" fill="currentColor"/>
+      <text x="81.5" y="6" font-size="17" fill="#F8FAFC" font-weight="650" text-anchor="middle">Zero-Trust</text>
+    </g>
+    <g stroke-linecap="round" stroke-linejoin="round">
+      <path d="M343 42H385L442 75 488 48 549 83M363 83H403L453 54" stroke="#1E293B"/>
+      <path d="M347 40H375M367 80H388" stroke="#526780" stroke-dasharray="2 5"/>
+      <path d="M373 53H406L451 79 480 62" stroke="#526780" stroke-width="1.5"/>
+  <g class="traffic" fill="#38BDF8">
+    <circle r="7" opacity=".48" filter="url(#glow)"/><circle r="3.7" stroke="#0D1117" stroke-width="1"/>
+    <animateMotion path="M373 53H406L451 79 480 62" dur="3.8s" begin="-1.5s" repeatCount="indefinite" calcMode="paced"/>
+  </g>
+      <path d="M480 69 521 45H550" stroke="#526780" stroke-width="1.5"/>
+  <g class="traffic" fill="#FF6B35">
+    <circle r="7" opacity=".48" filter="url(#glow)"/><circle r="3.7" stroke="#0D1117" stroke-width="1"/>
+    <animateMotion path="M480 69 521 45H550" dur="3.2s" begin="-2s" repeatCount="indefinite" calcMode="paced"/>
+  </g>
+      <circle cx="373" cy="53" r="3" fill="#526780"/><circle cx="550" cy="45" r="3" fill="#526780"/>
+      <g transform="translate(480 40) scale(0.59)" color="#10B981">
+    <g filter="url(#shadow)"><use xlink:href="#base" y="71"/></g>
+    <use xlink:href="#plane" y="60" fill="currentColor" opacity=".24" filter="url(#glow)"/>
+    <use xlink:href="#plane" y="58" stroke="currentColor" fill="currentColor" fill-opacity=".1" stroke-width="1.5"/>
+    <g class="float" style="animation-delay: -1s">
+      <use xlink:href="#cube" />
+      <g transform="matrix(1.22 .65 -1.22 .65 0 0)"><g stroke="#10B981" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"><path d="M0-13 11-9V-1Q11 8 0 13Q-11 8-11-1V-9ZM-5 0 -1 4 5-4"/></g></g>
+    </g>
+  </g>
+    </g>
+    <text x="28" y="119" font-size="28" fill="#F8FAFC" font-weight="750" letter-spacing="-.85">Sentinel AI Governance</text>
+    <text x="28" y="157" fill="#94A3B8" font-size="19">Go Security Gate · LangGraph · Local Ollama ·
+      <tspan x="28" dy="28">PHI Mask · 3D R3F</tspan>
+    </text>
+  </g>
+  <g transform="translate(12.5 249.5)" color="#38BDF8">
+    <use xlink:href="#card" />
+    <g transform="translate(28 47)">
+      <rect y="-18" width="169" height="36" rx="18" fill="currentColor" fill-opacity=".075" stroke="currentColor" stroke-opacity=".32"/>
+      <circle class="pulse" cx="20" r="9" fill="currentColor" style="animation-delay: -2s" opacity=".12"/>
+      <circle cx="20" r="4" fill="currentColor"/>
+      <text x="93.5" y="6" font-size="17" fill="#F8FAFC" font-weight="650" text-anchor="middle">70.8% → 77%</text>
+    </g>
+    <g stroke-linecap="round" stroke-linejoin="round">
+      <path d="M343 42H385L442 75 488 48 549 83M363 83H403L453 54" stroke="#1E293B"/>
+      <path d="M347 40H375M367 80H388" stroke="#526780" stroke-dasharray="2 5"/>
+      <path d="M373 53H406L451 79 480 62" stroke="#526780" stroke-width="1.5"/>
+  <g class="traffic" fill="#FF6B35">
+    <circle r="7" opacity=".48" filter="url(#glow)"/><circle r="3.7" stroke="#0D1117" stroke-width="1"/>
+    <animateMotion path="M373 53H406L451 79 480 62" dur="3.8s" begin="-2s" repeatCount="indefinite" calcMode="paced"/>
+  </g>
+      <path d="M480 69 521 45H550" stroke="#526780" stroke-width="1.5"/>
+  <g class="traffic" fill="#38BDF8">
+    <circle r="7" opacity=".48" filter="url(#glow)"/><circle r="3.7" stroke="#0D1117" stroke-width="1"/>
+    <animateMotion path="M480 69 521 45H550" dur="3.2s" begin="-2s" repeatCount="indefinite" calcMode="paced"/>
+  </g>
+      <circle cx="373" cy="53" r="3" fill="#526780"/><circle cx="550" cy="45" r="3" fill="#526780"/>
+      <g transform="translate(480 40) scale(0.59)" color="#38BDF8">
+    <g filter="url(#shadow)"><use xlink:href="#base" y="71"/></g>
+    <use xlink:href="#plane" y="60" fill="currentColor" opacity=".24" filter="url(#glow)"/>
+    <use xlink:href="#plane" y="58" stroke="currentColor" fill="currentColor" fill-opacity=".1" stroke-width="1.5"/>
+    <g class="float" style="animation-delay: -2s">
+      <use xlink:href="#cube" />
+      <g transform="matrix(1.22 .65 -1.22 .65 0 0)"><g stroke="#38BDF8" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"><path d="M-12 10V4M-4 10V-1M4 10V3M12 10V-6M-12-3 -4-8 3-3 12-12M5-12H12V-5"/></g></g>
+    </g>
+  </g>
+    </g>
+    <text x="28" y="119" font-size="28" fill="#F8FAFC" font-weight="750" letter-spacing="-.85">Enterprise Bid Win/Loss ML</text>
+    <text x="28" y="157" fill="#94A3B8" font-size="19">3,491 Projects · SageMaker · Databricks MLflow ·
+      <tspan x="28" dy="28">LightGBM · XGBoost</tspan>
+    </text>
+  </g>
+  <g transform="translate(609.5 249.5)" color="#FF6B35">
+    <use xlink:href="#card" />
+    <g transform="translate(28 47)">
+      <rect y="-18" width="174" height="36" rx="18" fill="currentColor" fill-opacity=".075" stroke="currentColor" stroke-opacity=".32"/>
+      <circle class="pulse" cx="20" r="9" fill="currentColor" style="animation-delay: -3s" opacity=".12"/>
+      <circle cx="20" r="4" fill="currentColor"/>
+      <text x="96" y="6" font-size="17" fill="#F8FAFC" font-weight="650" text-anchor="middle">1,966 Profiles</text>
+    </g>
+    <g stroke-linecap="round" stroke-linejoin="round">
+      <path d="M343 42H385L442 75 488 48 549 83M363 83H403L453 54" stroke="#1E293B"/>
+      <path d="M347 40H375M367 80H388" stroke="#526780" stroke-dasharray="2 5"/>
+      <path d="M373 53H406L451 79 480 62" stroke="#526780" stroke-width="1.5"/>
+  <g class="traffic" fill="#38BDF8">
+    <circle r="7" opacity=".48" filter="url(#glow)"/><circle r="3.7" stroke="#0D1117" stroke-width="1"/>
+    <animateMotion path="M373 53H406L451 79 480 62" dur="3.8s" begin="-2.5s" repeatCount="indefinite" calcMode="paced"/>
+  </g>
+      <path d="M480 69 521 45H550" stroke="#526780" stroke-width="1.5"/>
+  <g class="traffic" fill="#FF6B35">
+    <circle r="7" opacity=".48" filter="url(#glow)"/><circle r="3.7" stroke="#0D1117" stroke-width="1"/>
+    <animateMotion path="M480 69 521 45H550" dur="3.2s" begin="-2s" repeatCount="indefinite" calcMode="paced"/>
+  </g>
+      <circle cx="373" cy="53" r="3" fill="#526780"/><circle cx="550" cy="45" r="3" fill="#526780"/>
+      <g transform="translate(480 40) scale(0.59)" color="#FF6B35">
+    <g filter="url(#shadow)"><use xlink:href="#base" y="71"/></g>
+    <use xlink:href="#plane" y="60" fill="currentColor" opacity=".24" filter="url(#glow)"/>
+    <use xlink:href="#plane" y="58" stroke="currentColor" fill="currentColor" fill-opacity=".1" stroke-width="1.5"/>
+    <g class="float" style="animation-delay: -3s">
+      <use xlink:href="#cube" />
+      <g transform="matrix(1.22 .65 -1.22 .65 0 0)"><g stroke="#FF6B35" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"><circle r="4"/><circle cx="-10" cy="-10" r="3"/><circle cx="-10" cy="10" r="3"/><circle cx="10" cy="10" r="3"/><circle cx="10" cy="-10" r="3"/><path d="M-8-8-3-3M8-8 3-3M8 8 3 3M-8 8-3 3"/></g></g>
+    </g>
+  </g>
+    </g>
+    <text x="28" y="119" font-size="28" fill="#F8FAFC" font-weight="750" letter-spacing="-.85">Partner Multi-Agent Pipeline</text>
+    <text x="28" y="157" fill="#94A3B8" font-size="19">5-Agent LangGraph · Groq/Gemini/NIM Failover ·
+      <tspan x="28" dy="28">37 Automated Tests</tspan>
+    </text>
+  </g>
+</svg>

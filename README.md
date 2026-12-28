@@ -1,13 +1,13 @@
-<img src="./assets/hero-light-3d.svg" width="100%" alt="Vijayaragavan G — Forward Deployed Engineer | Multi-Agent AI, Databricks, Python &amp; Go Systems">
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark-3d.svg"><img src="./assets/hero-light-3d.svg" width="100%" alt="Vijayaragavan G — Forward Deployed Engineer | Multi-Agent AI, Databricks, Python &amp; Go Systems"></picture>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/vijayaragavan-govindaraju/"><img src="https://img.shields.io/badge/LinkedIn-0284C7?style=flat-square" height="25" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/vijayaragavan-govindaraju/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/linkedin-dark.svg"><img src="./assets/linkedin-light.svg" width="148" alt="LinkedIn"></picture></a>
   &nbsp;
-  <a href="mailto:vijayaragavan183@gmail.com"><img src="https://img.shields.io/badge/Email-E2E8F0?style=flat-square&amp;logo=gmail&amp;logoColor=FF4A03" height="25" alt="Email"></a>
+  <a href="mailto:vijayaragavan183@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/email-dark.svg"><img src="./assets/email-light.svg" width="125" alt="Email"></picture></a>
   &nbsp;
-  <a href="https://github.com/VijayaragavanGovindaraju"><img src="https://img.shields.io/badge/GitHub-E2E8F0?style=flat-square&amp;logo=github&amp;logoColor=0F172A" height="25" alt="GitHub"></a>
+  <a href="https://github.com/VijayaragavanGovindaraju"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/github-dark.svg"><img src="./assets/github-light.svg" width="138" alt="GitHub"></picture></a>
   &nbsp;
-  <a href="https://vijay-1806.github.io"><img src="https://img.shields.io/badge/Portfolio-059669?style=flat-square" height="25" alt="Portfolio"></a>
+  <a href="https://vijay-1806.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio-dark.svg"><img src="./assets/portfolio-light.svg" width="149" alt="Portfolio"></picture></a>
 </p>
 
 ### About Me
@@ -15,11 +15,11 @@
 I’m Vijayaragavan, a Forward Deployed Engineer building AI agents and data pipelines.<br>
 I use Python, Go and Databricks to predict bid outcomes, enrich profiles and automate queue recovery.
 
-<img src="./assets/section-divider.svg" width="100%" alt="">
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/section-divider-dark.svg"><img src="./assets/section-divider-light.svg" width="100%" alt=""></picture>
 
 ### What I Do
 
-<img src="./assets/architecture-strip.svg" width="100%" alt="Multi-agent AI → Data and ML platforms → Distributed systems → Zero-trust governance">
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/architecture-strip-dark.svg"><img src="./assets/architecture-strip-light.svg" width="100%" alt="Multi-agent AI → Data and ML platforms → Distributed systems → Zero-trust governance"></picture>
 
 - **Orchestrate agents.** Connect LangGraph agents to tools through MCP and route requests around model outages.
 - **Build ML pipelines.** Prepare data in Databricks, train models in SageMaker and compare runs in MLflow.
@@ -37,7 +37,7 @@ I use Python, Go and Databricks to predict bid outcomes, enrich profiles and aut
 
 ### Core Technologies
 
-![Python, Go, React, TypeScript, FastAPI, Flask, Docker, AWS, PostgreSQL, SQLite, MongoDB, Grafana, Prometheus, Linux, Bash, Git and GitHub Actions](https://skillicons.dev/icons?i=python,go,react,ts,fastapi,flask,docker,aws,postgres,sqlite,mongodb,grafana,prometheus,linux,bash,git,githubactions&theme=light&perline=9)
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,go,react,ts,fastapi,flask,docker,aws,postgres,sqlite,mongodb,grafana,prometheus,linux,bash,git,githubactions&amp;theme=dark&amp;perline=9"><img src="https://skillicons.dev/icons?i=python,go,react,ts,fastapi,flask,docker,aws,postgres,sqlite,mongodb,grafana,prometheus,linux,bash,git,githubactions&amp;theme=light&amp;perline=9" width="488" alt="Python, Go, React, TypeScript, FastAPI, Flask, Docker, AWS, PostgreSQL, SQLite, MongoDB, Grafana, Prometheus, Linux, Bash, Git and GitHub Actions"></picture>
 
 - **Languages & APIs** · `Python` `Go` `TypeScript` `React` `FastAPI` `Flask`
 - **Agents & inference** · `LangGraph` `MCP` `Ollama` `Groq` `Gemini` `NVIDIA NIM`
@@ -45,28 +45,20 @@ I use Python, Go and Databricks to predict bid outcomes, enrich profiles and aut
 - **Infrastructure & delivery** · `IBM MQ` `Docker` `AWS` `Linux` `Bash` `Git` `GitHub Actions`
 - **Observability & testing** · `Prometheus` `Grafana` `Loki` `Playwright`
 
-<img src="./assets/section-divider.svg" width="100%" alt="">
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/section-divider-dark.svg"><img src="./assets/section-divider-light.svg" width="100%" alt=""></picture>
 
 ### Key Projects
 
-<img src="./assets/projects-bento-light.svg" width="100%" alt="MQ Agent Self-Healer · 253K+ records. Sentinel AI Governance · Zero-trust. Enterprise Bid Win/Loss ML · 70.8% to 77%. Partner Multi-Agent Pipeline · 1,966 profiles.">
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/projects-bento-dark.svg"><img src="./assets/projects-bento-light.svg" width="100%" alt="MQ Agent Self-Healer · 253K+ records. Sentinel AI Governance · Zero-trust. Enterprise Bid Win/Loss ML · 70.8% to 77%. Partner Multi-Agent Pipeline · 1,966 profiles."></picture>
 
 [MQ Agent Self-Healer](./PROJECTS.md#mq-agent-self-healer) · [Sentinel AI Governance](./PROJECTS.md#sentinel-ai-governance) · [Enterprise Bid Win/Loss ML](./PROJECTS.md#enterprise-bid-winloss-ml) · [Partner Multi-Agent Pipeline](./PROJECTS.md#partner-multi-agent-pipeline)
 
-### What I'm Building Next
-
-<img src="./assets/roadmap-flow.svg" width="100%" alt="Production Agent Reliability → Databricks Data Engineering Pro → Reusable MCP Ecosystems">
-
-- Test how agents recover from timeouts, tool errors and model outages.
-- Build production data pipelines as I prepare for the Databricks Data Engineer Professional exam.
-- Package reusable MCP tools with shared policy checks and integration tests.
-
 ### Certifications & Achievements
 
-- **AWS** · Cloud Quest: Cloud Practitioner
-- **Anthropic** · Claude API & MCP Advanced Topics
-- **Databricks** · Lakebase & Genie
-- **LeetCode** · Solved 140+ problems in data structures and algorithms (DSA)
-- **Competitions** · 2nd Place at INT-CTF 2026 · PINAKA CTF · KI-CTF
+- **Anthropic / Claude Academy · [Claude Academy Badges — 18 Verified Credentials](https://github.com/VijayaragavanGovindaraju/claude-academy-badges)**<br>
+  [Building with the Claude API](https://academy.claude.com/courses/building-with-the-claude-api) · [Model Context Protocol: Advanced Topics](https://academy.claude.com/courses/model-context-protocol-advanced-topics)
+- **[AWS Cloud Quest: Cloud Practitioner](https://www.credly.com/org/amazon-web-services/badge/aws-cloud-quest-cloud-practitioner-training-badge)** — *Amazon Web Services*
+- **Databricks** · [Persistent Memory for AI Agents with Lakebase](https://www.databricks.com/training/catalog/building-persistent-memory-for-ai-agents-with-lakebase-on-databricks-5706) · [Reliable Conversational Agents with Genie](https://www.databricks.com/training/catalog/building-reliable-conversational-agents-with-genie-5217)
+- **Competitive Problem Solving** · 140+ [LeetCode](https://leetcode.com/problemset/) DSA problems · [2nd Place INT-CTF 2026](https://www.linkedin.com/in/vijayaragavan-govindaraju/) · [36 / 117 Teams PINAKA CTF 2026](https://pinakactf.com/) · [23rd Place KI-CTF](https://ctftime.org/event/3167)
 
-<img src="./assets/footer-light.svg" width="100%" alt="Vijayaragavan G · Forward Deployed Engineer · Tamil Nadu, India">
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg"><img src="./assets/footer-light.svg" width="100%" alt="Vijayaragavan G · Forward Deployed Engineer · Tamil Nadu, India"></picture>

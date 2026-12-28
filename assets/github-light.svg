@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+  width="138" height="48" viewBox="0 0 138 48" fill="none"
+  font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif"
+  role="img" aria-labelledby="title">
+  <title id="title">GitHub</title>
+  <style>
+    @keyframes nudge { 0%,76%,100% { transform: translate(0,0) } 88% { transform: translate(1.6px,-1.6px) } }
+    .out { animation: nudge 6s ease-in-out infinite -2s }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important }
+      .traffic { display: none }
+    }
+  </style>
+  <defs><linearGradient id="button" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#F1F6FC"/></linearGradient></defs>
+  <rect x="1" y="2" rx="22" width="136" height="44" fill="url(#button)" stroke="#CBD5E1" stroke-opacity="0.84"/>
+  <g transform="translate(26 24)" color="#0F172A" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="-6" cy="-8" r="3"/><circle cx="-6" cy="8" r="3"/><circle cx="7" cy="-8" r="3"/><path d="M-6-5V5M7-5Q7 1 1 1Q-6 1-6 5"/></g>
+  <text x="46" y="30" font-size="16" fill="#0F172A" font-weight="650" letter-spacing="-.3">GitHub</text>
+  <g transform="translate(118 24)">
+    <path class="out" d="M-4 4 4-4M-3-4H4V3" stroke="#475569" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
