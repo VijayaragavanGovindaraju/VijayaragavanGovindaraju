@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 16" width="1200" height="16" role="presentation">
+  <defs>
+    <!-- Base fading rail -->
+    <linearGradient id="base-rail" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B1120" stop-opacity="0" />
+      <stop offset="20%" stop-color="#1E293B" stop-opacity="0.95" />
+      <stop offset="50%" stop-color="#334155" stop-opacity="1" />
+      <stop offset="80%" stop-color="#1E293B" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#0B1120" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- Traveling neon beam -->
+    <linearGradient id="pulse-beam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0" />
+      <stop offset="32%" stop-color="#38BDF8" stop-opacity="0.85" />
+      <stop offset="52%" stop-color="#FFFFFF" stop-opacity="1" />
+      <stop offset="70%" stop-color="#FF4A03" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#FF4A03" stop-opacity="0" />
+    </linearGradient>
+
+    <filter id="beam-glow" x="-40%" y="-400%" width="180%" height="900%">
+      <feGaussianBlur stdDeviation="2.6" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <clipPath id="div-clip">
+      <rect x="0" y="0" width="1200" height="16" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#div-clip)">
+    <!-- Hairline baseline -->
+    <rect x="0" y="7.5" width="1200" height="1" fill="url(#base-rail)" />
+
+    <!-- Center diamond anchor node -->
+    <polygon points="600,4 606,8 600,12 594,8" fill="#0B1120" stroke="#FF4A03" stroke-opacity="0.6" stroke-width="1" />
+    <circle cx="600" cy="8" r="1.6" fill="#38BDF8">
+      <animate attributeName="opacity" values="0.35;1;0.35" dur="2.6s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Animated glowing beam sweeping infinitely left -> right -->
+    <rect x="-260" y="6.8" width="240" height="2.4" rx="1.2" fill="url(#pulse-beam)" filter="url(#beam-glow)">
+      <animate attributeName="x" values="-260;1220" dur="3.8s" repeatCount="indefinite" />
+    </rect>
+
+    <!-- Subtle return spark (cyan/emerald) -->
+    <rect x="1220" y="7.2" width="140" height="1.6" rx="0.8" fill="#10B981" fill-opacity="0.65" filter="url(#beam-glow)">
+      <animate attributeName="x" values="1220;-180" dur="5.6s" begin="-1.9s" repeatCount="indefinite" />
+    </rect>
+  </g>
+</svg>

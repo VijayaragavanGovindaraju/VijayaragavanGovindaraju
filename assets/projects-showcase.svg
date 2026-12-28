@@ -1,0 +1,369 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520" role="img" aria-labelledby="bento-title bento-desc">
+  <title id="bento-title">Featured Engineering Systems — Bento Showcase</title>
+  <desc id="bento-desc">2x2 glassmorphic bento grid highlighting four production AI, ML, and distributed systems projects.</desc>
+
+  <defs>
+    <!-- Canvas background -->
+    <radialGradient id="bento-bg" cx="50%" cy="0%" r="90%">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="55%" stop-color="#060913" />
+      <stop offset="100%" stop-color="#04070F" />
+    </radialGradient>
+
+    <!-- Card glass surface -->
+    <linearGradient id="card-fill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#131D31" stop-opacity="0.96" />
+      <stop offset="50%" stop-color="#111827" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#0B1120" stop-opacity="0.98" />
+    </linearGradient>
+
+    <!-- Subtle top glass sheen -->
+    <linearGradient id="glass-sheen" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.06" />
+      <stop offset="40%" stop-color="#FFFFFF" stop-opacity="0.01" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- Accent corner glows inside cards -->
+    <radialGradient id="card-glow-orange" cx="85%" cy="15%" r="60%">
+      <stop offset="0%" stop-color="#FF4A03" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#FF4A03" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="card-glow-cyan" cx="85%" cy="15%" r="60%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="card-glow-emerald" cx="85%" cy="15%" r="60%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Border trace gradients -->
+    <linearGradient id="trace-orange" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF4A03" />
+      <stop offset="50%" stop-color="#FFB28A" />
+      <stop offset="100%" stop-color="#FF4A03" />
+    </linearGradient>
+    <linearGradient id="trace-cyan" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#BAE6FD" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+    <linearGradient id="trace-emerald" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10B981" />
+      <stop offset="50%" stop-color="#6EE7B7" />
+      <stop offset="100%" stop-color="#10B981" />
+    </linearGradient>
+    <linearGradient id="trace-duo" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#FF4A03" />
+      <stop offset="100%" stop-color="#10B981" />
+    </linearGradient>
+
+    <!-- Subtle outer border -->
+    <linearGradient id="outer-stroke" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.28" />
+      <stop offset="50%" stop-color="#FF4A03" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.28" />
+    </linearGradient>
+
+    <!-- Soft glow filter -->
+    <filter id="icon-glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="2.6" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <!-- Micro grid pattern -->
+    <pattern id="card-dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.7" fill="#64748B" fill-opacity="0.16" />
+    </pattern>
+
+    <clipPath id="clip-canvas">
+      <rect x="1" y="1" width="1198" height="518" rx="16" />
+    </clipPath>
+    <clipPath id="clip-c1"><rect x="28" y="60" width="560" height="206" rx="14" /></clipPath>
+    <clipPath id="clip-c2"><rect x="612" y="60" width="560" height="206" rx="14" /></clipPath>
+    <clipPath id="clip-c3"><rect x="28" y="288" width="560" height="206" rx="14" /></clipPath>
+    <clipPath id="clip-c4"><rect x="612" y="288" width="560" height="206" rx="14" /></clipPath>
+
+    <style>
+      .sans {
+        font-family: 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif;
+      }
+      .mono {
+        font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace;
+      }
+      .scan-border-a {
+        stroke-dasharray: 220 1280;
+        animation: traceBorder 9s linear infinite;
+      }
+      .scan-border-b {
+        stroke-dasharray: 220 1280;
+        animation: traceBorder 9s linear infinite;
+        animation-delay: -2.25s;
+      }
+      .scan-border-c {
+        stroke-dasharray: 220 1280;
+        animation: traceBorder 9s linear infinite;
+        animation-delay: -4.5s;
+      }
+      .scan-border-d {
+        stroke-dasharray: 220 1280;
+        animation: traceBorder 9s linear infinite;
+        animation-delay: -6.75s;
+      }
+      @keyframes traceBorder {
+        from { stroke-dashoffset: 1500; }
+        to { stroke-dashoffset: 0; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#clip-canvas)">
+    <!-- Canvas backdrop -->
+    <rect x="0" y="0" width="1200" height="520" fill="url(#bento-bg)" />
+
+    <!-- Header bar -->
+    <g transform="translate(30, 34)">
+      <rect x="0" y="-10" width="4" height="14" rx="2" fill="#FF4A03" />
+      <text x="14" y="1" class="mono" font-size="11.5" font-weight="700" letter-spacing="2.4" fill="#F1F5F9">FEATURED ENGINEERING SYSTEMS</text>
+      <text x="318" y="1" class="mono" font-size="10.5" letter-spacing="1.6" fill="#64748B">// 04 PRODUCTION ARCHITECTURES</text>
+      <text x="1140" y="1" text-anchor="end" class="mono" font-size="10" letter-spacing="1.4" fill="#475569">2X2 BENTO  ·  SELF-HOSTED SVG</text>
+    </g>
+
+    <!-- ================================================================ -->
+    <!-- CARD 1: MQ Agent Self-Healer (Top-Left)                          -->
+    <!-- ================================================================ -->
+    <g>
+      <g clip-path="url(#clip-c1)">
+        <rect x="28" y="60" width="560" height="206" rx="14" fill="url(#card-fill)" />
+        <rect x="28" y="60" width="560" height="206" rx="14" fill="url(#card-dots)" />
+        <rect x="28" y="60" width="560" height="206" rx="14" fill="url(#card-glow-orange)" />
+        <rect x="28" y="60" width="560" height="90" fill="url(#glass-sheen)" />
+      </g>
+      <!-- Base border + animated scanning beam -->
+      <rect x="28" y="60" width="560" height="206" rx="14" fill="none" stroke="#1E293B" stroke-width="1.2" />
+      <rect x="28" y="60" width="560" height="206" rx="14" fill="none" stroke="url(#trace-orange)" stroke-width="1.8" class="scan-border-a" opacity="0.92" />
+
+      <!-- Icon container -->
+      <g transform="translate(52, 82)">
+        <rect x="0" y="0" width="42" height="42" rx="10" fill="#FF4A03" fill-opacity="0.12" stroke="#FF4A03" stroke-opacity="0.48" stroke-width="1" />
+        <!-- Pulse / queue self-heal vector icon -->
+        <path d="M 9 22 L 15 22 L 18.5 13 L 23.5 30 L 27 22 L 33 22" fill="none" stroke="#FF7A3D" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" filter="url(#icon-glow)" />
+        <circle cx="33" cy="22" r="2.2" fill="#FF4A03">
+          <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite" />
+        </circle>
+      </g>
+
+      <!-- Card index & status badge -->
+      <g transform="translate(564, 96)">
+        <rect x="-102" y="-12" width="102" height="20" rx="10" fill="#0B1120" stroke="#FF4A03" stroke-opacity="0.42" stroke-width="0.9" />
+        <circle cx="-89" cy="-2" r="2.6" fill="#10B981" />
+        <text x="-80" y="1.5" class="mono" font-size="8.6" font-weight="600" letter-spacing="0.9" fill="#CBD5E1">PUBLIC REPO</text>
+      </g>
+
+      <!-- Title & subtitle -->
+      <text x="108" y="100" class="sans" font-size="20" font-weight="700" fill="#F8FAFC">MQ Agent Self-Healer</text>
+      <text x="108" y="119" class="mono" font-size="10.2" letter-spacing="0.6" fill="#FF9166">AUTONOMOUS SRE &amp; MESSAGING RECOVERY</text>
+
+      <!-- Description -->
+      <text x="52" y="152" class="sans" font-size="12.8" fill="#94A3B8">Concurrent Go workers + LangGraph agent with allowlisted MCP tools</text>
+      <text x="52" y="170" class="sans" font-size="12.8" fill="#94A3B8">monitoring IBM MQ stalls with Prometheus, Grafana, Loki &amp; LangSmith.</text>
+
+      <!-- Metric strip -->
+      <line x1="52" y1="188" x2="564" y2="188" stroke="#1E293B" stroke-width="1" />
+      <text x="52" y="210" class="mono" font-size="10.5" font-weight="700" fill="#FFB28A">253K+ RECORDS</text>
+      <text x="172" y="210" class="mono" font-size="10" fill="#475569">│</text>
+      <text x="190" y="210" class="mono" font-size="10.5" fill="#CBD5E1">ALLOWLISTED MCP</text>
+      <text x="326" y="210" class="mono" font-size="10" fill="#475569">│</text>
+      <text x="344" y="210" class="mono" font-size="10.5" fill="#6EE7B7">LANGSMITH TRACED</text>
+
+      <!-- Tag pills -->
+      <g transform="translate(52, 226)" class="mono" font-size="9.6" font-weight="600">
+        <rect x="0" y="0" width="42" height="22" rx="6" fill="#0B1120" stroke="#334155" /><text x="21" y="14.5" text-anchor="middle" fill="#38BDF8">Go</text>
+        <rect x="50" y="0" width="84" height="22" rx="6" fill="#0B1120" stroke="#334155" /><text x="92" y="14.5" text-anchor="middle" fill="#E2E8F0">LangGraph</text>
+        <rect x="142" y="0" width="48" height="22" rx="6" fill="#0B1120" stroke="#334155" /><text x="166" y="14.5" text-anchor="middle" fill="#FF9166">MCP</text>
+        <rect x="198" y="0" width="66" height="22" rx="6" fill="#0B1120" stroke="#334155" /><text x="231" y="14.5" text-anchor="middle" fill="#E2E8F0">IBM MQ</text>
+        <rect x="272" y="0" width="62" height="22" rx="6" fill="#0B1120" stroke="#334155" /><text x="303" y="14.5" text-anchor="middle" fill="#94A3B8">Docker</text>
+        <rect x="342" y="0" width="86" height="22" rx="6" fill="#0B1120" stroke="#334155" /><text x="385" y="14.5" text-anchor="middle" fill="#94A3B8">Playwright</text>
+      </g>
+    </g>
+
+    <!-- ================================================================ -->
+    <!-- CARD 2: Sentinel AI Governance (Top-Right)                       -->
+    <!-- ================================================================ -->
+    <g>
+      <g clip-path="url(#clip-c2)">
+        <rect x="612" y="60" width="560" height="206" rx="14" fill="url(#card-fill)" />
+        <rect x="612" y="60" width="560" height="206" rx="14" fill="url(#card-dots)" />
+        <rect x="612" y="60" width="560" height="206" rx="14" fill="url(#card-glow-cyan)" />
+        <rect x="612" y="60" width="560" height="90" fill="url(#glass-sheen)" />
+      </g>
+      <rect x="612" y="60" width="560" height="206" rx="14" fill="none" stroke="#1E293B" stroke-width="1.2" />
+      <rect x="612" y="60" width="560" height="206" rx="14" fill="none" stroke="url(#trace-cyan)" stroke-width="1.8" class="scan-border-b" opacity="0.92" />
+
+      <!-- Shield icon -->
+      <g transform="translate(636, 82)">
+        <rect x="0" y="0" width="42" height="42" rx="10" fill="#38BDF8" fill-opacity="0.12" stroke="#38BDF8" stroke-opacity="0.48" stroke-width="1" />
+        <path d="M 21 9 L 31 13.5 L 31 22 C 31 27.8 26.6 31.6 21 33.5 C 15.4 31.6 11 27.8 11 22 L 11 13.5 Z" fill="none" stroke="#38BDF8" stroke-width="1.9" stroke-linejoin="round" filter="url(#icon-glow)" />
+        <path d="M 16.5 21.5 L 19.8 24.8 L 26 18.2" fill="none" stroke="#BAE6FD" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+      </g>
+
+      <!-- Status badge -->
+      <g transform="translate(1148, 96)">
+        <rect x="-112" y="-12" width="112" height="20" rx="10" fill="#0B1120" stroke="#38BDF8" stroke-opacity="0.42" stroke-width="0.9" />
+        <circle cx="-99" cy="-2" r="2.6" fill="#38BDF8" />
+        <text x="-90" y="1.5" class="mono" font-size="8.6" font-weight="600" letter-spacing="0.9" fill="#CBD5E1">ARCHITECTURE</text>
+      </g>
+
+      <!-- Title & subtitle -->
+      <text x="692" y="100" class="sans" font-size="20" font-weight="700" fill="#F8FAFC">Sentinel AI Governance</text>
+      <text x="692" y="119" class="mono" font-size="10.2" letter-spacing="0.6" fill="#7DD3FC">ZERO-TRUST AI CONTROL DESK</text>
+
+      <!-- Description -->
+      <text x="636" y="152" class="sans" font-size="12.8" fill="#94A3B8">Compiled Go Security Gate (PHI masking, 15-min tokens, SHA-256 audit</text>
+      <text x="636" y="170" class="sans" font-size="12.8" fill="#94A3B8">chain) paired with local Ollama LangGraph &amp; interactive 3D R3F view.</text>
+
+      <!-- Metric strip -->
+      <line x1="636" y1="188" x2="1148" y2="188" stroke="#1E293B" stroke-width="1" />
+      <text x="636" y="210" class="mono" font-size="10.5" font-weight="700" fill="#7DD3FC">GO SECURITY GATE</text>
+      <text x="768" y="210" class="mono" font-size="10" fill="#475569">│</text>
+      <text x="786" y="210" class="mono" font-size="10.5" fill="#CBD5E1">LOCAL OLLAMA</text>
+      <text x="896" y="210" class="mono" font-size="10" fill="#475569">│</text>
+      <text x="914" y="210" class="mono" font-size="10.5" fill="#6EE7B7">SHA-256 AUDIT</text>
+
+      <!-- Tag pills -->
+      <g transform="translate(636, 226)" class="mono" font-size="9.6" font-weight="600">
+        <rect x="0" y="0" width="90" height="22" rx="6" fill="#0B1120" stroke="#334155" /><text x="45" y="14.5" text-anchor="middle" fill="#38BDF8">Go Gate</text>
+        <rect x="98" y="0" width="84" height="22" rx="6" fill="#0B1120" stroke="#334155" /><text x="140" y="14.5" text-anchor="middle" fill="#E2E8F0">LangGraph</text>
+        <rect x="190" y="0" width="98" height="22" rx="6" fill="#0B1120" stroke="#334155" /><text x="239" y="14.5" text-anchor="middle" fill="#6EE7B7">Local Ollama</text>
+        <rect x="296" y="0" width="62" height="22" rx="6" fill="#0B1120" stroke="#334155" /><text x="327" y="14.5" text-anchor="middle" fill="#FF9166">3D R3F</text>
+        <rect x="366" y="0" width="72" height="22" rx="6" fill="#0B1120" stroke="#334155" /><text x="402" y="14.5" text-anchor="middle" fill="#94A3B8">FastAPI</text>
+      </g>
+    </g>
+
+    <!-- ================================================================ -->
+    <!-- CARD 3: Enterprise Bid Win/Loss ML (Bottom-Left)                 -->
+    <!-- ================================================================ -->
+    <g>
+      <g clip-path="url(#clip-c3)">
+        <rect x="28" y="288" width="560" height="206" rx="14" fill="url(#card-fill)" />
+        <rect x="28" y="288" width="560" height="206" rx="14" fill="url(#card-dots)" />
+        <rect x="28" y="288" width="560" height="206" rx="14" fill="url(#card-glow-emerald)" />
+        <rect x="28" y="288" width="560" height="90" fill="url(#glass-sheen)" />
+      </g>
+      <rect x="28" y="288" width="560" height="206" rx="14" fill="none" stroke="#1E293B" stroke-width="1.2" />
+      <rect x="28" y="288" width="560" height="206" rx="14" fill="none" stroke="url(#trace-emerald)" stroke-width="1.8" class="scan-border-c" opacity="0.92" />
+
+      <!-- ML Trend icon -->
+      <g transform="translate(52, 310)">
+        <rect x="0" y="0" width="42" height="42" rx="10" fill="#10B981" fill-opacity="0.12" stroke="#10B981" stroke-opacity="0.48" stroke-width="1" />
+        <path d="M 10 29 L 17 22 L 22 25 L 32 13" fill="none" stroke="#10B981" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" filter="url(#icon-glow)" />
+        <path d="M 26 13 L 32 13 L 32 19" fill="none" stroke="#6EE7B7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+        <line x1="10" y1="32" x2="32" y2="32" stroke="#475569" stroke-width="1.2" stroke-linecap="round" />
+      </g>
+
+      <!-- Status badge -->
+      <g transform="translate(564, 324)">
+        <rect x="-116" y="-12" width="116" height="20" rx="10" fill="#0B1120" stroke="#10B981" stroke-opacity="0.42" stroke-width="0.9" />
+        <circle cx="-103" cy="-2" r="2.6" fill="#10B981" />
+        <text x="-94" y="1.5" class="mono" font-size="8.6" font-weight="600" letter-spacing="0.9" fill="#CBD5E1">PRODUCTION ML</text>
+      </g>
+
+      <!-- Title & subtitle -->
+      <text x="108" y="328" class="sans" font-size="20" font-weight="700" fill="#F8FAFC">Enterprise Bid Win/Loss ML</text>
+      <text x="108" y="347" class="mono" font-size="10.2" letter-spacing="0.6" fill="#6EE7B7">LEAKAGE-FREE PREDICTIVE PIPELINE</text>
+
+      <!-- Description -->
+      <text x="52" y="380" class="sans" font-size="12.8" fill="#94A3B8">Benchmarked LightGBM, XGBoost, CatBoost &amp; Stacking ensembles across</text>
+      <text x="52" y="398" class="sans" font-size="12.8" fill="#94A3B8">AWS SageMaker and Databricks MLflow for pre-bid decision scoring.</text>
+
+      <!-- Metric strip with accuracy lift callout -->
+      <line x1="52" y1="416" x2="564" y2="416" stroke="#1E293B" stroke-width="1" />
+      <text x="52" y="438" class="mono" font-size="10.5" font-weight="700" fill="#6EE7B7">3,491 PROJECTS</text>
+      <text x="174" y="438" class="mono" font-size="10" fill="#475569">│</text>
+      <text x="192" y="438" class="mono" font-size="10.5" fill="#CBD5E1">DATABRICKS MLFLOW</text>
+      <text x="342" y="438" class="mono" font-size="10" fill="#475569">│</text>
+      <text x="360" y="438" class="mono" font-size="10.5" font-weight="700" fill="#FFB28A">70.8% → 77% ACC</text>
+
+      <!-- Tag pills -->
+      <g transform="translate(52, 454)" class="mono" font-size="9.6" font-weight="600">
+        <rect x="0" y="0" width="84" height="22" rx="6" fill="#0B1120" stroke="#334155" /><text x="42" y="14.5" text-anchor="middle" fill="#FF9166">SageMaker</text>
+        <rect x="92" y="0" width="90" height="22" rx="6" fill="#0B1120" stroke="#334155" /><text x="137" y="14.5" text-anchor="middle" fill="#38BDF8">Databricks</text>
+        <rect x="190" y="0" width="66" height="22" rx="6" fill="#0B1120" stroke="#334155" /><text x="223" y="14.5" text-anchor="middle" fill="#6EE7B7">MLflow</text>
+        <rect x="264" y="0" width="80" height="22" rx="6" fill="#0B1120" stroke="#334155" /><text x="304" y="14.5" text-anchor="middle" fill="#E2E8F0">LightGBM</text>
+        <rect x="352" y="0" width="76" height="22" rx="6" fill="#0B1120" stroke="#334155" /><text x="390" y="14.5" text-anchor="middle" fill="#94A3B8">CatBoost</text>
+        <rect x="436" y="0" width="52" height="22" rx="6" fill="#0B1120" stroke="#334155" /><text x="462" y="14.5" text-anchor="middle" fill="#94A3B8">SQL</text>
+      </g>
+    </g>
+
+    <!-- ================================================================ -->
+    <!-- CARD 4: Partner Multi-Agent Pipeline (Bottom-Right)              -->
+    <!-- ================================================================ -->
+    <g>
+      <g clip-path="url(#clip-c4)">
+        <rect x="612" y="288" width="560" height="206" rx="14" fill="url(#card-fill)" />
+        <rect x="612" y="288" width="560" height="206" rx="14" fill="url(#card-dots)" />
+        <rect x="612" y="288" width="560" height="206" rx="14" fill="url(#card-glow-orange)" />
+        <rect x="612" y="288" width="560" height="90" fill="url(#glass-sheen)" />
+      </g>
+      <rect x="612" y="288" width="560" height="206" rx="14" fill="none" stroke="#1E293B" stroke-width="1.2" />
+      <rect x="612" y="288" width="560" height="206" rx="14" fill="none" stroke="url(#trace-duo)" stroke-width="1.8" class="scan-border-d" opacity="0.92" />
+
+      <!-- 5-node mesh icon -->
+      <g transform="translate(636, 310)">
+        <rect x="0" y="0" width="42" height="42" rx="10" fill="#FF4A03" fill-opacity="0.10" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1" />
+        <g stroke="#38BDF8" stroke-opacity="0.7" stroke-width="1.2">
+          <line x1="21" y1="21" x2="12" y2="12" />
+          <line x1="21" y1="21" x2="30" y2="12" />
+          <line x1="21" y1="21" x2="12" y2="30" />
+          <line x1="21" y1="21" x2="30" y2="30" />
+        </g>
+        <circle cx="12" cy="12" r="2.6" fill="#38BDF8" />
+        <circle cx="30" cy="12" r="2.6" fill="#10B981" />
+        <circle cx="12" cy="30" r="2.6" fill="#10B981" />
+        <circle cx="30" cy="30" r="2.6" fill="#38BDF8" />
+        <circle cx="21" cy="21" r="3.4" fill="#FF4A03" filter="url(#icon-glow)" />
+      </g>
+
+      <!-- Status badge -->
+      <g transform="translate(1148, 324)">
+        <rect x="-102" y="-12" width="102" height="20" rx="10" fill="#0B1120" stroke="#10B981" stroke-opacity="0.42" stroke-width="0.9" />
+        <circle cx="-89" cy="-2" r="2.6" fill="#10B981" />
+        <text x="-80" y="1.5" class="mono" font-size="8.6" font-weight="600" letter-spacing="0.9" fill="#CBD5E1">PUBLIC REPO</text>
+      </g>
+
+      <!-- Title & subtitle -->
+      <text x="692" y="328" class="sans" font-size="20" font-weight="700" fill="#F8FAFC">Partner Multi-Agent Pipeline</text>
+      <text x="692" y="347" class="mono" font-size="10.2" letter-spacing="0.6" fill="#FFB28A">RESILIENT ENRICHMENT ORCHESTRATION</text>
+
+      <!-- Description -->
+      <text x="636" y="380" class="sans" font-size="12.8" fill="#94A3B8">5-agent LangGraph engine with cross-provider LLM failover (Groq,</text>
+      <text x="636" y="398" class="sans" font-size="12.8" fill="#94A3B8">Gemini, NVIDIA NIM), anti-spoofing checks &amp; async SQLite checkpoints.</text>
+
+      <!-- Metric strip -->
+      <line x1="636" y1="416" x2="1148" y2="416" stroke="#1E293B" stroke-width="1" />
+      <text x="636" y="438" class="mono" font-size="10.5" font-weight="700" fill="#7DD3FC">5-AGENT GRAPH</text>
+      <text x="748" y="438" class="mono" font-size="10" fill="#475569">│</text>
+      <text x="766" y="438" class="mono" font-size="10.5" fill="#FFB28A">1,966 PROFILES</text>
+      <text x="888" y="438" class="mono" font-size="10" fill="#475569">│</text>
+      <text x="906" y="438" class="mono" font-size="10.5" fill="#6EE7B7">37 AUTO TESTS</text>
+
+      <!-- Tag pills -->
+      <g transform="translate(636, 454)" class="mono" font-size="9.6" font-weight="600">
+        <rect x="0" y="0" width="66" height="22" rx="6" fill="#0B1120" stroke="#334155" /><text x="33" y="14.5" text-anchor="middle" fill="#38BDF8">Python</text>
+        <rect x="74" y="0" width="84" height="22" rx="6" fill="#0B1120" stroke="#334155" /><text x="116" y="14.5" text-anchor="middle" fill="#E2E8F0">LangGraph</text>
+        <rect x="166" y="0" width="54" height="22" rx="6" fill="#0B1120" stroke="#334155" /><text x="193" y="14.5" text-anchor="middle" fill="#FF9166">Groq</text>
+        <rect x="228" y="0" width="66" height="22" rx="6" fill="#0B1120" stroke="#334155" /><text x="261" y="14.5" text-anchor="middle" fill="#7DD3FC">Gemini</text>
+        <rect x="302" y="0" width="90" height="22" rx="6" fill="#0B1120" stroke="#334155" /><text x="347" y="14.5" text-anchor="middle" fill="#6EE7B7">NVIDIA NIM</text>
+        <rect x="400" y="0" width="64" height="22" rx="6" fill="#0B1120" stroke="#334155" /><text x="432" y="14.5" text-anchor="middle" fill="#94A3B8">SQLite</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Crisp outer frame -->
+  <rect x="1" y="1" width="1198" height="518" rx="16" fill="none" stroke="url(#outer-stroke)" stroke-width="1.3" />
+</svg>
